@@ -1,1 +1,1 @@
-# Stylehub
+# StyleHub is a responsive fashion e-commerce website built with HTML5, CSS3, JavaScript, Bootstrap 5, Font Awesome, and LocalStorage. It provides product browsing, search, cart management, user authentication, orders, customer support, and an admin dashboard.
